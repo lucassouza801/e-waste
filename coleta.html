@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Portal E-Waste - Pontos de Coleta</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">    
+    <!-- Estilo CSS -->
+    <link rel="stylesheet" href="assets/style/estilo.css">
+    <!-- Javascript -->
+    <script src="assets/scripts/script.js"></script>
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+
+    <!-- Barra de navegação -->
+    <header>
+        <nav class="barra-navegacao">
+            <div class="container-logo">
+                <img src="assets/images/logo.png" alt="Logo" class="logo">
+                <h2 class="nome-portal">Portal E-Waste</h2>
+            </div>
+            <ul class="links-navegacao">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="causas.html">Suas Causas</a></li>
+                <li><a href="impactos.html">Seus impactos</a></li>
+                <li><a href="prevencao.html">Como prevenir</a></li>
+            </ul>
+            <div class="container-botao">
+                <a href="coleta.html"><button class="botao-navegacao"><p class="pagina-ativa">Pontos de coleta</p></button></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Conteúdo principal da página -->
+        <article class="classeum">
+            <div class="flex-container">
+                <div class="texto-container">
+                    <h1 class="titulo-gradiente-1">Pontos de Coleta</h1>
+                    <p>Preencha os dados abaixo para encontrar os pontos de coleta da sua cidade e faça sua parte contra o lixo eletrônico! Os dados de pontos de coleta foram obtidos do site <a href="https://greeneletron.org.br/localizador">Greenletron</a></p>
+                    <form class="form-pesquisa" id="form-pesquisa">
+                        <br>
+                        <label for="estado" name="estado">Selecione seu estado:</label>
+                        <select name="estado" id="estado" onchange="procurarCidades()">
+                            <option selected>Selecione seu estado</option>
+                            <option value="ac">Acre</option>
+                            <option value="al">Alagoas</option>
+                            <option value="ap">Amapá</option>
+                            <option value="am">Amazonas</option>
+                            <option value="ba">Bahia</option>
+                            <option value="ce">Ceará</option>
+                            <option value="df">Distrito Federal</option>
+                            <option value="es">Espírito Santo</option>
+                            <option value="go">Goiás</option>
+                            <option value="ma">Maranhão</option>
+                            <option value="mt">Mato Grosso</option>
+                            <option value="ms">Mato Grosso do Sul</option>
+                            <option value="mg">Minas Gerais</option>
+                            <option value="pa">Pará</option>
+                            <option value="pb">Paraíba</option>
+                            <option value="pr">Paraná</option>
+                            <option value="pe">Pernambuco</option>
+                            <option value="pi">Piauí</option>
+                            <option value="rj">Rio de Janeiro</option>
+                            <option value="rn">Rio Grande do Norte</option>
+                            <option value="rs">Rio Grande do Sul</option>
+                            <option value="ro">Rondônia</option>
+                            <option value="rr">Roraima</option>
+                            <option value="sc">Santa Catarina</option>
+                            <option value="sp">São Paulo</option>
+                            <option value="se">Sergipe</option>
+                            <option value="to">Tocantins</option>
+                        </select>
+                        <br>
+                        <label for="cidade" name="cidade">Selecione sua cidade:</label>
+                        <select name="cidade" id="cidade" disabled>
+                            <option selected>Selecione sua cidade</option>
+                        </select>
+                        <br>
+                        <button type="button" name="botaoPesquisar" onclick="fazerPesquisa()">Pesquisar</button>
+                    </form>
+                </div>
+                <lord-icon
+                    src="https://cdn.lordicon.com/qeemqlwz.json"
+                    trigger="in"
+                    state="in-reveal"
+                    style="width:250px;height:250px">
+                </lord-icon>
+            </div>
+        </article>
+
+        <!-- Resultados da pesquisa -->
+        <article class="classeum">
+            <h1 class="titulo-gradiente-2" id="titulo-resultados-pesquisa">Resultados da pesquisa</h1>
+            <p id="pontos-coleta-descricao">Os resultados serão exibidos aqui.</p>
+            <div class="resultados" id="resultados"></div>
+        </article>
+
+        <!-- Conteúdo secundário da página -->
+        <article class="classeum">
+            <h1 class="titulo-gradiente-2">Saiba mais sobre o lixo eletrônico</h1>
+            <p>Explore as páginas do nosso site e descubra mais sobre o lixo eletrônico.</p>
+            <div class="paginas-grid">
+                <div class="classedois">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/xirobkro.json"
+                        trigger="hover"
+                        style="width:150px;height:150px">
+                    </lord-icon>
+                    <p>O que é?</p>
+                    <span>O lixo eletrônico é um termo utilizado para descrever os resíduos provenientes de dispositivos eletrônicos que foram descartados, como computadores, celulares, televisões, tablets, notebooks, video games, entre outros.</span>
+                    <br>
+                    <a href="index.html"><button class="botao-acao"><p>Saiba mais</p></button></a>
+                </div>
+                <div class="classedois">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/drxwpfop.json"
+                        trigger="hover"
+                        style="width:150px;height:150px">
+                    </lord-icon>
+                    <p>Causas</p>
+                    <span>As causas do lixo eletrônico podem ser atribuídas a diversos fatores, como o rápido avanço tecnológico que leva à obsolescência dos dispositivos, a falta de conscientização sobre o descarte adequado, entre outros.</span>
+                    <br>
+                    <a href="causas.html"><button class="botao-acao"><p>Saiba mais</p></button></a>
+                </div>
+                <div class="classedois">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/pbbsmkso.json"
+                        trigger="hover"
+                        style="width:150px;height:150px">
+                    </lord-icon>
+                    <p>Consequências</p>
+                    <span>As consequências do lixo eletrônico incluem a contaminação do solo, da água e do ar devido aos componentes tóxicos presentes nos dispositivos descartados, o agravamento do aquecimento global, entre outros problemas.</span>
+                    <br>
+                    <a href="impactos.html"><button class="botao-acao"><p>Saiba mais</p></button></a>
+                </div>
+                <div class="classedois">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/fndnhvea.json"
+                        trigger="hover"
+                        style="width:150px;height:150px">
+                    </lord-icon>
+                    <p>Como prevenir</p>
+                    <span>Algumas possíveis prevenções contra o lixo eletrônico incluem a reciclagem de dispositivos eletrônicos, a doação de eletrônicos em bom estado, bem como também a conscientização da população.</span>
+                    <br>
+                    <a href="prevencao.html"><button class="botao-acao"><p>Saiba mais</p></button></a>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2024 Portal E-Waste. Todos os direitos reservados.</p>
+        <p>Icons by <a href="https://lordicon.com/"> Lordicon.com</a></p>
+    </footer>
+
+</body>
+
+</html>

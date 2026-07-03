@@ -1,0 +1,290 @@
+/* Corpo da página */
+body {
+    background-color: #efefef;
+    text-align: center;
+}
+
+/* Estilização da seleção de conteúdos */
+.barra-navegacao ::selection,
+.classeum p ::selection {
+    background-color: rgb(24, 225, 152);
+}
+
+/* Pseudoelementos */
+.endereco-local::after {
+    content: "."
+}
+
+/* Estilização da classe classeum */
+.classeum {
+    background-color: #fff;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.classeum .flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.classeum .texto-container {
+    flex: 1;
+    align-self: flex-start;
+    text-align: left;
+}
+
+.classeum p {
+    line-height: 1.2em;
+    font-size: 1.3em;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+
+.classeum h1 {
+    margin: 0;
+}
+
+.classeum img {
+    flex: 0.5;
+    object-fit: contain;
+}
+
+/* Estilização do botão de ação */
+.botao-acao {
+    margin-top: 20px;
+    background-color: #18E198;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+.botao-acao span {
+    font-size: 1.3em;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+}
+
+/* Estilização da classedois */
+.classedois {
+    background-color: #074173;
+    margin-top: 10px;
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+
+/* Lista de páginas */
+.paginas-grid {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    padding: 10px;
+}
+
+.paginas-grid .classedois,
+.resultados-grid .classedois {
+    padding: 20px;
+    margin: 10px;
+    object-fit: cover;
+}
+
+.paginas-grid .classedois p,
+.resultados-grid .classedois p{
+    color: white
+}
+
+.paginas-grid .classedois span,
+.resultados-grid .classedois span{
+    margin-top: 10px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 400;
+    text-align: justify;
+    color: white;
+}
+
+/* Lista de resultados das pesquisas */
+.resultados-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 0.5fr);
+}
+
+/* Estilização do formulário */
+
+.form-pesquisa label {
+    font-family: 'poppins', sans-serif;
+    font-weight: 400;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+.form-pesquisa select {
+    width: 25%
+}
+
+.form-pesquisa button,
+.botao-mapa {
+    margin-top: 10px;
+    background-color: #18E198;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 20px;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+}
+
+.botao-mapa a{
+    text-decoration-style: none;
+}
+
+/* Estilização dos títulos em gradiente */
+.titulo-gradiente-1 {
+    text-align: left;
+    font-size: 2em;
+    font-family: 'poppins', sans-serif;
+    font-weight: 800;
+    background-image: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    background-clip:text;
+    margin-bottom: 0;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.titulo-gradiente-2 {
+    font-size: 2em;
+    font-family: 'poppins', sans-serif;
+    font-weight: 800;
+    background-image: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    background-clip:text;
+    margin-bottom: 0;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.titulo-gradiente-3 {
+    font-size: 2em;
+    font-family: 'poppins', sans-serif;
+    font-weight: 800;
+    background: #C1F25E;
+    background: linear-gradient(135deg, #C1F25E, #E1EF40);
+    background-clip:text;
+    margin-bottom: 0;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Estilização do footer */
+footer {
+    bottom: 0;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #074173;
+    border-radius: 10px;
+}
+
+footer p,
+footer a{
+    text-decoration: none;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    font-style: bold;
+    color: white;
+}
+
+footer a {
+    color: #18E198;
+}
+
+footer a:hover {
+    color: #00bfa5;
+}
+
+/* Estilização da barra de navegação */ 
+
+.barra-navegacao {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    background-color: #074173;
+    border-radius: 10px;
+    line-height: 1em;
+}
+
+.barra-navegacao .container-logo {
+    flex: 0.4;
+    display: flex;
+    align-items: center;
+}
+
+.barra-navegacao .container-logo .logo {
+    height: 50px;
+}
+
+.barra-navegacao .nome-portal {
+    padding-left: 10px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+.barra-navegacao .links-navegacao {
+    flex: 0.8;
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.barra-navegacao .container-botao {
+    flex: 0.3;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.barra-navegacao .botao-navegacao {
+    background-color: blue;
+    color: white;
+    padding: 1px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.barra-navegacao .links-navegacao a:hover,
+.barra-navegacao .botao-navegacao p:hover {
+    color: #18E198;
+}
+
+form button:hover,
+.botao-acao:hover,
+.classedois button:hover{
+    background-color: #00bfa5;
+}
+
+
+.barra-navegacao .links-navegacao a, .barra-navegacao .botao-navegacao p {
+    letter-spacing: 0.01px;
+    text-transform: uppercase;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+}
+
+.barra-navegacao .links-navegacao a.pagina-ativa {
+    color: rgb(24, 225, 152);
+}
